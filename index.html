@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preserve o Meio Ambiente 🌿</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f7f4;
+            color: #2d3748;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2e7d32, #1b5e20);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            width: 260px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            border-top: 5px solid #4caf50;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #2e7d32;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #4a5568;
+            line-height: 1.5;
+        }
+
+        .interactive-section {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 40px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .interactive-section h2 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+
+        .action-btn {
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background 0.2s;
+            margin-top: 15px;
+        }
+
+        .action-btn:hover {
+            background-color: #388e3c;
+        }
+
+        .counter {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #1b5e20;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌱 Juntos Pelo Meio Ambiente</h1>
+        <p>Pequenas atitudes diárias transformam o futuro do nosso planeta.</p>
+    </header>
+
+    <main class="container">
+        
+        <div class="card-grid">
+            <div class="card">
+                <h3>💧 Economize Água</h3>
+                <p>Feche a torneira ao escovar os dentes e reduza o tempo no banho para preservar nosso recurso mais precioso.</p>
+            </div>
+
+            <div class="card">
+                <h3>♻️ Recicle o Lixo</h3>
+                <p>Separe resíduos orgânicos dos recicláveis. O descarte correto reduz o acúmulo de plástico nos oceanos.</p>
+            </div>
+
+            <div class="card">
+                <h3>⚡ Energia Limpa</h3>
+                <p>Desligue lâmpadas ao sair do cômodo e aproveite ao máximo a luz natural durante o dia.</p>
+            </div>
+        </div>
+
+        <section class="interactive-section">
+            <h2>Compromisso Ecológico</h2>
+            <p>Clique no botão abaixo cada vez que você realizar uma ação sustentável hoje!</p>
+            
+            <button class="action-btn" id="ecoBtn">Fiz uma ação verde hoje! 🍃</button>
+            
+            <div class="counter">
+                Total de ações realizadas: <span id="ecoCount">0</span>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        const btn = document.getElementById('ecoBtn');
+        const countSpan = document.getElementById('ecoCount');
+        let count = 0;
+
+        btn.addEventListener('click', () => {
+            count++;
+            countSpan.textContent = count;
+            
+            // Efeito de feedback simples
+            btn.style.transform = 'scale(0.95)';
+            setTimeout(() => btn.style.transform = 'scale(1)', 100);
+        });
+    </script>
+
+</body>
+</html>
